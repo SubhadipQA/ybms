@@ -16,20 +16,20 @@ ybms/
 ├── docker-compose.yml
 ├── .gitignore
 ├── .env.example
-├── .github/                      (added in Step 5: CI/CD)
+├── .github/                      
 │   └── workflows/
 │
 ├── docs/
 │   ├── PROJECT_CHARTER.md
 │   ├── RULES.md
 │   ├── FOLDER_STRUCTURE.md
-│   ├── DEVELOPMENT_PROCESS.md    (Step 4)
-│   ├── CI_CD.md                  (Step 5)
-│   ├── TESTING_STANDARDS.md      (Step 6)
-│   ├── BRD.md                    (Sprint 0)
-│   ├── BUSINESS_WORKFLOWS.md     (Sprint 0)
-│   ├── DATABASE_ERD.md           (Sprint 0)
-│   └── API_DOCUMENTATION.md      (Sprint 0)
+│   ├── DEVELOPMENT_PROCESS.md    
+│   ├── CI_CD.md                  
+│   ├── TESTING_STANDARDS.md      
+│   ├── BRD.md                    
+│   ├── BUSINESS_WORKFLOWS.md     
+│   ├── DATABASE_ERD.md           
+│   └── API_DOCUMENTATION.md      
 │
 ├── frontend/
 │   └── src/
